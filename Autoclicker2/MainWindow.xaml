@@ -1,0 +1,27 @@
+<Window x:Class="Autoclicker2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Autoclicker2" Height="200" Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Stormshot Autoclicker" 
+                       FontSize="18" 
+                       FontWeight="Bold" 
+                       HorizontalAlignment="Center" 
+                       Margin="0,0,0,20"/>
+            
+            <Button Name="ClickButton" 
+                    Content="Click in Stormshot Window" 
+                    Height="40" 
+                    FontSize="14"
+                    Click="Button_Click"/>
+            
+            <TextBlock Name="StatusText" 
+                       Text="Ready to click" 
+                       HorizontalAlignment="Center" 
+                       Margin="0,10,0,0"
+                       Foreground="Gray"/>
+        </StackPanel>
+    </Grid>
+</Window>
